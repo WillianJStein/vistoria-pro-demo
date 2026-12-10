@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3
+*.sqlite3-journal
+.env*
+!.env.example
+media/
+static/
+
+# Imagens e dados temporarios de benchmark
+benchmark_images/
+benchmark_delta/
+benchmark_inputs/
+scratch_grid_*.jpg
+benchmark_results_*.json
+
+# Scripts temporarios de diagnostico e teste
+patch_*.py
+scratch_*.py
+analisa_resultados_*.py

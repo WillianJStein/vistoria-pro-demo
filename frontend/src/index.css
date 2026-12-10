@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-google-blue: #4285f4;
+  --color-google-red: #ea4335;
+  --color-google-yellow: #fbbc05;
+  --color-google-green: #34a853;
+
+  /* Prism Neutral Palette from Image */
+  --color-neutral-25: #FDFDFD;
+  --color-neutral-50: #FAFAFA;
+  --color-neutral-100: #F5F5F5;
+  --color-neutral-200: #E9EAEB;
+  --color-neutral-300: #D5D7DA;
+  --color-neutral-400: #A4A7AE;
+  --color-neutral-500: #717680;
+  --color-neutral-600: #535862;
+  --color-neutral-700: #414651;
+  --color-neutral-800: #252B37;
+  --color-neutral-900: #181D27;
+  --color-neutral-950: #0D121C;
+
+  /* Prism Brand Palette */
+  --color-brand-500: #7a8ab1;
+  --color-brand-600: #68759a;
+  --color-brand-700: #56617d;
+  --color-brand-800: #495266;
+  --color-brand-900: #2b2f3b;
+
+  /* Prism Warning Palette from Image */
+  --color-warning-50: #FFFAEB;
+  --color-warning-100: #FEF0C7;
+  --color-warning-300: #FEC84B;
+  --color-warning-600: #DC6803;
+  --color-warning-700: #B54708;
+  --color-warning-900: #7A2E0E;
+}
+
+@layer base {
+  body {
+    @apply bg-neutral-50 text-neutral-900 transition-colors duration-200;
+  }
+
+  .dark {
+    @apply bg-neutral-950 text-neutral-50;
+    color-scheme: dark;
+  }
+}
+
+/* Custom scrollbar for dark mode */
+.dark ::-webkit-scrollbar {
+  width: 10px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #202124;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #3c4043;
+  border-radius: 5px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #5f6368;
+}

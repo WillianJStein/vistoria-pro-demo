@@ -1,0 +1,40 @@
+# Dependencies & Virtual Environments
+node_modules/
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Environment Variables (keep examples only)
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# Local Databases & Backups
+*.sqlite3
+*.sqlite3-journal
+*.db
+*.bak
+
+# Media, Static & Build Outputs
+media/
+static/
+staticfiles/
+dist/
+build/
+coverage/
+
+# Logs & OS/IDE Artifacts
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
